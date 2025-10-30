@@ -11,6 +11,6 @@ package git.midterm_review;
 public class Midterm_review {
 
     public static void main(String[] args) {
-        System.out.println("rev 1 local!");
+        System.out.println("rev 2 local!");
     }
 }
